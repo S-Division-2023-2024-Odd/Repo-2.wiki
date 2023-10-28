@@ -110,6 +110,3 @@ _Design a Semi-automatic Mechanism which can work Consistently Efficient ,it sho
 
 
 
-
-
-
