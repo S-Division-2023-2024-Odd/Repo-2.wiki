@@ -8,8 +8,8 @@
 
                  Table 1 : Questions and Answers
 
-|SL no.   |                 Questions              |                Answers                  |     Objects/Constraints/Functions    |
-|---------|----------------------------------------|-----------------------------------------|--------------------------------------|
+|SL no.|              Questions              |             Answers                  |     Objects/Constraints/Functions    |
+|------|-------------------------------------|--------------------------------------|--------------------------------------|
 |1 | What does Geneva mechanism do? | Translate a continuous rotational movement into intermittent rotatry motion |Function|
 |2 | How many minimum slots are required in Geneva Wheel mechanism? | Three|Constraint|
 |3 | What could be the rpm of Driver wheel? | 10rpm to 20 rpm|Constraint|
@@ -30,3 +30,62 @@
 |18 | How much does Whithworth machanism cost? | Rupees 3000|Constraint|
 |19 | What should be the size of Whithwoth mechanism? | 2ft*2ft*2ft|Constraint|
 |20 | Should the mechanism cost vary depending on season? | It should be portable|Objective|
+
+
+
+## 1.2 Basic Survey and Requirements
+ 
+         Table 2 : Observation from Literature Survey
+
+|SL no.|    Observation from Survey    |    Requirements   |
+|------|-------------------------------|-------------------|
+|1| Weight of SYSTEM| Able to carry and transport easily|
+|2| Alarms by SYSTEM| Mechanism should give required Indications|
+|3|Duration|Mechanism should be built within 2 months|
+|4|Cost|Mechanism should be economically fit|
+|5|Load|Mechanism can hold the load upto 500g|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
