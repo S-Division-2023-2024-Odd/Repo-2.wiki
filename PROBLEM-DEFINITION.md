@@ -46,12 +46,36 @@
 |5|Load|Mechanism can hold the load upto 500g|
 
 
+## 1.3 Identifying Client's Objectives
+_Step 1:Prepare a list of design Objectives_
 
+       Table 3: Objectives Identified
 
+|SL no.|      Objectives     |
+|------|---------------------|
+|01|Mechanism should be _Semi-automatic_|
+|02|Mechanism should be _Portable_|
+|03|Mechanism should be _Consistent_|
+|04|Mecahnism should be of _Light weight_|
+|05|Mechanism should be _highly Efficient_|
+## Problem definition version 1.1 :-
+  _Design a Semi-automatic Mechanism which can work Consistently Efficient ,it should be of Light weight and Portable_
 
+## 1.4 Identify Constraints
+Step 1: Prepare list of design Constraints
 
-
-
+     Table 4 : Constraints Identified
+|SL no.|           Constraints        |
+|------|------------------------------|
+|01|Mechanism to be built within 2 months|
+|02|Mechanism should atleast hold upto 500g of load |
+|03|Mechanism with dimensions 2 cubic ft|
+|04|Mechanism should work continuously for 3 to 4 hours|
+|05|Mechanism should be built within 3000 Rupees|
+|06|Mechansim durable for 5 months|
+|07|Mechansim is used in 2 to 3 machine|
+## Problem definition version 1.2 :-
+_Design a Semi-automatic Mechanism which can work Consistently Efficient ,it should be of Light weight and Portable. Mechanism should not exceed size of 2 cubic ft, can be able to work continuously for 3 to 4 hours, can carry a load upto 500g, durable upto 5 months within 3000 rupees budget and should be prepared within 2 months_
 
 
 
