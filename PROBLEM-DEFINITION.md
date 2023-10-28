@@ -23,10 +23,10 @@
 |11 | Do you want any insturctions to be displayed | Yes|Function|
 |12 | How much horsepower should the mechanism contain? | Between 10 to 40 horsepower|Constraint|
 |13 | What is the use when we depend on Pulley system? | Easy way to lift heavy objects, as compared to lifting the object barehanded|Objective|
-|14 | Why is Pulley mechanism oftenly used? | to transport load from one place to another|Function|
+|14 | Why is Pulley mechanism oftenly used? | To transport load from one place to another|Function|
 |15 | What is the minimum load carried by Pulley? | atleast upto 15kg|Constraint|
 |16 | How should be handeling of Pulley mechansim? | easy and efficient to be handled by everyone|Objective|
-|17 | What does Whitworth mechanism do? | Used to convert rotary motion to back&forth motion|Function|
+|17 | What does Whitworth mechanism do? |Converts rotary motion to back&forth motion|Function|
 |18 | How much does Whithworth machanism cost? | Rupees 3000|Constraint|
 |19 | What should be the size of Whithwoth mechanism? | 2ft*2ft*2ft|Constraint|
 |20 | Should the mechanism cost vary depending on season? | It should be portable|Objective|
@@ -62,7 +62,7 @@ _Step 1:Prepare a list of design Objectives_
   _Design a Semi-automatic Mechanism which can work Consistently Efficient ,it should be of Light weight and Portable_
 
 ## 1.4 Identify Constraints
-Step 1: Prepare list of design Constraints
+_Step 1: Prepare list of design Constraints_
 
      Table 4 : Constraints Identified
 |SL no.|           Constraints        |
@@ -78,6 +78,21 @@ Step 1: Prepare list of design Constraints
 _Design a Semi-automatic Mechanism which can work Consistently Efficient ,it should be of Light weight and Portable. Mechanism should not exceed size of 2 cubic ft, can be able to work continuously for 3 to 4 hours, can carry a load upto 500g, durable upto 5 months within 3000 rupees budget and should be prepared within 2 months_
 
 
+## 1.5 Establish Function
+_Step 1: Prepare a list of a design functions_
+
+     Table 5: Identified functions
+
+|SL no.|          Functions        |
+|------|---------------------------|
+|01|Translates a continuous rotational movement into intermittent rotatory motion|
+|02| To convert rotary motion into to and fro motion|
+|03|Used to transmit one wheel motion to another|
+|04|To transport load from one place to another|
+|05|Converts rotary motion to back and forth motion|
+
+## Problem definition version 1.3 :-
+_Design a Semi-automatic Mechanism which can work Consistently Efficient ,it should be of Light weight and Portable. Mechanism should not exceed size of 2 cubic ft, can be able to work continuously for 3 to 4 hours, can carry a load upto 500g, durable upto 5 months within 3000 rupees budget and should be prepared within 2 months. Mechanism translates a continuous rotational movement into intermittent rotatory motion, rotary motion into to-fro motion or rotary motion to back and forth motion, transport load from one place to another, transmit one wheel motion to another_
 
 
 
