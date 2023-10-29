@@ -22,11 +22,13 @@
 |19|Braking systems|
 
 
-
-
 # 2 Function tree
 
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-2/assets/147504412/5eeefe75-d836-4ec5-a549-1cbc0a236c59)
+
+
+# 3 Function clustering
+
 
 
 
