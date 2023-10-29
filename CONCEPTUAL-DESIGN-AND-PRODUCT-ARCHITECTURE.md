@@ -29,6 +29,7 @@
 
 # 3 Function clustering
 
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-2/assets/147504412/5157c6ff-b191-4234-9509-719614678309)
 
 
 
