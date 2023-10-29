@@ -1,4 +1,4 @@
-# Establishing Function
+# 1 Establishing Function
 |Sl.no|Functions|
 |-----|---------|
 |1|To lift heavy objects|
@@ -20,3 +20,8 @@
 |17|Power generation|
 |18|communication between locomotive crews and control centres|
 |19|Braking systems|
+
+
+
+
+# 2 Function tree
