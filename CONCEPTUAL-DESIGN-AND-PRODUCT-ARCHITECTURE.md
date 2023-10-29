@@ -33,7 +33,12 @@
 
 
 
-
+# 4 Sub systems Identified
+1. Pulley and Rope mechanism
+1. Whitworth mechanism
+1. Reciprocating mechanism
+1. Geneva mechanism
+1. Locomotive mechanism
 
 
 
