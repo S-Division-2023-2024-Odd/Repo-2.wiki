@@ -40,7 +40,7 @@
 1. Geneva mechanism
 1. Locomotive mechanism
 
-# Establishing Means-Morphological Chart
+# 5 Establishing Means-Morphological Chart
 
 
 
