@@ -1,3 +1,22 @@
 # Establishing Function
 |Sl.no|Functions|
 |-----|---------|
+|1|To lift heavy objects|
+|2|Load distribution|
+|3|Tension adjustment|
+|4|Energy transmission|
+|5|Convert rotary to reciprocating motion|
+|6|Controlling direction|
+|7|Providing Quick return|
+|8|Regulating stroke length|
+|9|Compressing machines|
+|10|Reciprocating saws for cutting|
+|11|Fluid pumps|
+|12|Engines|
+|13|Intermittent motion|
+|14|Controlled stopping|
+|15|synchronization|
+|16|Reduce wear and tear of the components|
+|17|Power generation|
+|18|communication between locomotive crews and control centres|
+|19|Braking systems|
